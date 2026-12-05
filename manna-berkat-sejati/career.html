@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karir — Bergabung Bersama Manna Group</title>
+<meta name="description" content="Bergabunglah dengan Manna Group sebagai crew kapal. Daftar sekarang dan lengkapi data pelaut Anda.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { DEFAULT: '#0B2D4D', dark: '#07182A', light: '#16456F' },
+          ocean: { DEFAULT: '#115C8C', light: '#2F8FCB', pale: '#EAF3F9' },
+          ink: '#16242F',
+          mist: '#F4F7FA',
+          line: '#DCE6EE',
+        },
+        fontFamily: {
+          display: ['"Nunito Sans"', 'sans-serif'],
+          body: ['"Open Sans"', 'sans-serif'],
+          brand: ['"Manrope"', 'sans-serif'],
+        },
+        boxShadow: {
+          card: '0 20px 40px -16px rgba(11,45,77,0.25), 0 8px 16px -10px rgba(11,45,77,0.18)',
+          soft: '0 12px 28px -14px rgba(11,45,77,0.20)',
+        },
+      },
+    },
+  };
+</script>
+<style>
+  html, body { overflow-x: hidden; max-width: 100%; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Open Sans', sans-serif; color: #16242F; }
+  h1, h2, h3, .font-display { font-family: 'Nunito Sans', sans-serif; letter-spacing: -0.02em; }
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s cubic-bezier(.22,1,.36,1), transform .6s cubic-bezier(.22,1,.36,1); }
+  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body class="bg-white text-ink antialiased">
+
+<!-- ============ HEADER ============ -->
+<header class="fixed top-0 inset-x-0 z-50 bg-white/95 backdrop-blur border-b border-line">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3 shrink-0">
+      <img src="logo-new.png" alt="Logo Manna Group" class="h-10 sm:h-[72px] w-auto shrink-0">
+      <span class="font-brand font-extrabold text-navy text-[13px] sm:text-[16px] leading-tight truncate tracking-wide">MANNA GROUP</span>
+    </a>
+    <a href="index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-ocean transition-colors">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7 4L3 8l4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Kembali ke Beranda
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="relative pt-20 bg-gradient-to-br from-[#07182A] via-[#0B2D4D] to-[#16456F] overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.05]" style="background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E&quot;)"></div>
+  <div class="relative max-w-4xl mx-auto px-6 lg:px-10 py-24 lg:py-28 text-center reveal">
+    <p class="text-xs font-semibold uppercase tracking-wider text-ocean-light">Karir</p>
+    <h1 class="mt-4 font-display font-extrabold text-4xl sm:text-5xl text-white leading-[1.1]">
+      Bergabung Bersama<br>Crew Manna Group
+    </h1>
+    <p class="mt-6 text-white/70 leading-relaxed max-w-2xl mx-auto">
+      Kami membuka kesempatan bagi pelaut profesional untuk bergabung dalam jaringan armada dan mitra kapal Manna Group. Lengkapi formulir pendaftaran di bawah ini dan tim kami akan menghubungi Anda.
+    </p>
+  </div>
+</section>
+
+<!-- ============ FORM PENDAFTARAN ============ -->
+<section class="max-w-3xl mx-auto px-6 lg:px-10 py-20 lg:py-24">
+  <div class="reveal text-center mb-10">
+    <h2 class="font-display font-bold text-2xl lg:text-3xl text-navy">Formulir Pendaftaran Crew</h2>
+    <p class="mt-3 text-ink/60 text-sm max-w-lg mx-auto">
+      Siapkan Nomor Buku Pelaut, sertifikat, CV, dan dokumen pendukung dalam format PDF/JPG sebelum mengisi formulir.
+    </p>
+  </div>
+
+  <div class="reveal rounded-2xl ring-1 ring-line shadow-card overflow-hidden">
+    <!--
+      TODO: Ganti "REPLACE_WITH_TALLY_FORM_ID" dengan ID form Tally Anda.
+      Buat form di https://tally.so dengan field:
+      Nama Lengkap*, Nomor WhatsApp*, Jabatan yang Dilamar*, Pengalaman Berlayar*,
+      Nomor Buku Pelaut*, Sertifikat yang Dimiliki*, Upload CV*, Upload Dokumen Pendukung*
+      Lalu ambil Share Link / Embed ID dari menu Share > Embed pada Tally.
+    -->
+    <iframe
+      data-tally-src="https://tally.so/embed/xXokJ5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+      loading="lazy"
+      width="100%"
+      height="700"
+      frameborder="0"
+      marginheight="0"
+      marginwidth="0"
+      title="Formulir Pendaftaran Crew — Manna Group">
+    </iframe>
+  </div>
+
+  <div class="reveal mt-8 text-center text-sm text-ink/50">
+    Kendala mengisi formulir? Hubungi kami langsung via
+    <a href="https://wa.me/62000000000" target="_blank" rel="noopener" class="font-semibold text-ocean hover:text-navy transition-colors">WhatsApp</a>.
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-navy-dark text-white/60 py-12">
+  <div class="max-w-6xl mx-auto px-6 lg:px-10">
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-4">
+        <img src="logo-new.png" alt="Logo Manna Group" class="h-10 w-auto">
+        <p class="font-brand font-bold text-white text-sm tracking-wide">MANNA GROUP</p>
+      </div>
+      <p class="text-xs text-white/30">© 2026 Manna Group. Hak cipta dilindungi.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://tally.so/widgets/embed.js"></script>
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+  }, { threshold: 0, rootMargin: '0px 0px -5% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Load Tally embeds once the widget script is ready
+  window.addEventListener('load', () => {
+    if (typeof Tally !== 'undefined') Tally.loadEmbeds();
+  });
+</script>
+
+</body>
+</html>
